@@ -8,5 +8,6 @@ module.exports = {
       // provider
       network_id: "*" // Match any network id
     }
-  }
+  },
+  // compilers:{}
 }
