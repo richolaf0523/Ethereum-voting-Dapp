@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "truffle.js",
+  "auth" : "vector",
   "directories": {
     "test": "test"
   },
