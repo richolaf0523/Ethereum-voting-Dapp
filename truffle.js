@@ -9,5 +9,6 @@ module.exports = {
       network_id: "*" // Match any network id
     }
   },
-  // compilers:{}
+  // compilers:{},
+  // contracts_build_directory:///
 }
